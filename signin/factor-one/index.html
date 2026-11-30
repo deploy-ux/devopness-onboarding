@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#786efd">
+<title>Sign In - Devopness</title>
+<link rel="icon" href="https://assets.devopness.com/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../auth/auth.css?v=1301">
+<script>(()=>{try{const t=/\/signin\//.test(location.pathname)?"sky":"desk",s=sessionStorage.getItem("boy-side");s&&s!==t&&document.documentElement.classList.add(t==="sky"?"to-sky":"to-desk"),addEventListener("pagehide",()=>{try{sessionStorage.setItem("boy-side",t)}catch{}}),addEventListener("pageswap",e=>{const i=e.activation?.entry?.url||"";e.viewTransition&&!/\/(signin|signup)\//.test(i)&&e.viewTransition.skipTransition()})}catch{}})();</script>
+<style>.prototype-label{position:fixed;left:16px;bottom:16px;z-index:4;margin:0;padding:4px 8px;border:1px solid #abb4c5;border-radius:8px;background:#fff;color:#4a526a;font:400 12px/16px Roboto,system-ui,sans-serif;pointer-events:none}@media(max-width:1023px){.form-column .prototype-label{position:static;margin-top:24px}}@media(max-width:599px){#app~.prototype-label{bottom:49px}}</style>
+</head>
+<body data-screen="sign-in-password" data-root="../../">
+<div class="page">
+<aside class="panel purple" aria-label="Devopness">
+<a class="brand-logo" href="../../" aria-label="Devopness website"><img src="https://assets.devopness.com/images/logo-symbol-devopness.svg" alt="">devopness</a>
+<section class="sky" aria-hidden="true">
+<svg class="clouds back-clouds" viewBox="0 0 800 300" preserveAspectRatio="xMidYMin slice"><g><circle cx="0" cy="74" r="70"/><circle cx="112" cy="62" r="56"/><circle cx="232" cy="72" r="66"/><circle cx="362" cy="66" r="60"/><circle cx="482" cy="74" r="70"/><circle cx="612" cy="64" r="58"/><circle cx="722" cy="72" r="66"/><circle cx="822" cy="66" r="60"/><rect x="-80" y="66" width="980" height="240"/></g></svg>
+<div class="sign-in-scene"><div class="body"><img class="boy" src="../../auth/boy-on-clouds.svg" alt="" width="504" height="290"></div></div>
+<svg class="clouds front-clouds" viewBox="0 0 800 300" preserveAspectRatio="xMidYMin slice"><g class="side-left"><circle cx="40" cy="66" r="60"/><circle cx="130" cy="58" r="52"/><circle cx="215" cy="66" r="56"/><circle cx="300" cy="68" r="64"/><circle cx="385" cy="62" r="50"/><rect x="-40" y="62" width="520" height="240"/></g><g class="side-right"><circle cx="415" cy="64" r="52"/><circle cx="500" cy="66" r="62"/><circle cx="590" cy="64" r="54"/><circle cx="680" cy="62" r="58"/><circle cx="770" cy="64" r="56"/><rect x="320" y="62" width="520" height="240"/></g></svg>
+</section>
+</aside>
+<main class="form-column">
+<div class="mobile-top"><a class="brand-logo" href="../../" aria-label="Devopness website"><img src="https://assets.devopness.com/images/logo-symbol-devopness.svg" alt="">devopness</a></div>
+<form class="form" id="form">
+<input type="email" id="account" name="username" autocomplete="username" readonly hidden>
+<h1>Enter your password</h1>
+<p class="sub">Enter the password associated with your account</p>
+<p class="identity"><span class="account-email"></span><a href="../../signin/" aria-label="Edit the email"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m11 2.5 2.5 2.5L6 12.5l-3.2.7.7-3.2Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></a></p>
+<div class="field" data-field="password">
+<div class="label-row"><label for="password">Password</label><a href="https://app.devopness.com/signin" target="_blank" rel="noopener">Forgot password?<span class="sr-only"> (opens in a new tab)</span></a></div>
+<div class="box"><input id="password" name="password" type="password" autocomplete="current-password" aria-describedby="password-state" required><span class="check done-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="m3.5 8.2 3 3 6-6.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><button type="button" class="eye" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true" class="eye-open"><path d="M1 8s2.5-5 7-5 7 5 7 5-2.5 5-7 5-7-5-7-5Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg>
+<svg viewBox="0 0 16 16" aria-hidden="true" class="eye-closed" hidden><path d="M1 8s2.5-5 7-5 7 5 7 5-2.5 5-7 5-7-5-7-5Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M2 14 14 2" stroke="currentColor" stroke-width="1.5"/></svg></button></div>
+<p class="state" id="password-state" aria-live="polite"></p>
+</div>
+<div class="action"><button type="submit" class="btn primary" id="primary"><span class="button-label">Continue</span></button></div>
+<p class="way"><a href="https://app.devopness.com/signin" target="_blank" rel="noopener">Use another method<span class="sr-only"> (opens in a new tab)</span></a></p>
+</form>
+<p class="prototype-label">Prototype. This is not the Devopness app.</p>
+</main>
+</div>
+<script src="../../auth/auth.js?v=1301"></script>
+</body>
+</html>
